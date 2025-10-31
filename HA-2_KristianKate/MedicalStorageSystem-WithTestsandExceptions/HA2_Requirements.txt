@@ -1,0 +1,17 @@
+1. Exception Handling
+   - Handle multiple exception types
+   - Rethrow exceptions where needed
+   - Use try-with-resources for resource management
+   - Demonstrate chaining exceptions
+
+2. Unit Testing
+   - Unit tests for major classes (5 tests per class)
+   - Test suite to group all test cases
+   - Run tests and provide results evidence
+
+3. Output/Deliverables
+   - Working Java project
+   - Logging directories and metadata file
+   - UML diagrams
+   - Testing evidence
+   - Project presentation recording
